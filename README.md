@@ -10,7 +10,7 @@ Huddle is a small always-on-top Windows overlay. It lists every active Copilot a
 questions without opening the window it runs in. **This plugin is the whole of Huddle: say "install huddle" in an Agency session and
 it is on your screen in about 30 seconds, and every later version arrives the same way, from this folder of the playground.**
 
-![Huddle's pane in light and dark mode. A question about which pipeline template to extend is open, with its options and a box to type in. Below it two sessions show a progress bar, at 50 and 40 per cent, one has failed and one has completed. The header counts three sessions that need input.](docs/img/hero.png)
+![Huddle's pane in light and dark mode. A question about which pipeline template to extend is open, with its options and a box to type in. Below it two sessions show a progress bar, at 50 and 40 per cent, one has failed and one has completed. The header counts three sessions that need input.](/hero.png)
 
 **Contents:** [The answer in 30 seconds](#the-answer-in-30-seconds) &middot; [1 Problem](#1-the-problem) &middot;
 [2 Solution](#2-the-solution) (what a session shows: [progress, activity and subagents](#what-each-session-tells-you), and
@@ -45,7 +45,7 @@ nobody knows. The founding brief was one sentence: *when I minimise VS Code or A
 
 The same three tasks, with and without Huddle:
 
-![Two timelines of the same three agent tasks on one scale from 0 to 120 minutes. Today, Agents A, B and C wait 37, 8 and 55 minutes for someone to notice that they asked something, shown as hatched orange bars labelled "waiting to be noticed", and the last of them is done at 115 minutes. With Huddle the hatched waits shrink to 3, 2 and 4 minutes and all three are done at 72 minutes, a green band marks the 43 minutes sooner, and the waiting for a person falls from 100 minutes to 9. Each agent is one of Huddle's own characters: it concentrates while it works, opens its eyes wide with an orange exclamation mark when it needs a person, and smiles when it is done.](docs/img/waiting-time.png)
+![Two timelines of the same three agent tasks on one scale from 0 to 120 minutes. Today, Agents A, B and C wait 37, 8 and 55 minutes for someone to notice that they asked something, shown as hatched orange bars labelled "waiting to be noticed", and the last of them is done at 115 minutes. With Huddle the hatched waits shrink to 3, 2 and 4 minutes and all three are done at 72 minutes, a green band marks the 43 minutes sooner, and the waiting for a person falls from 100 minutes to 9. Each agent is one of Huddle's own characters: it concentrates while it works, opens its eyes wide with an orange exclamation mark when it needs a person, and smiles when it is done.](/waiting-time.png)
 
 All three finish at 115 minutes today and at 72 with Huddle. This is an illustrative model, not measured data: only the waiting for
 a person differs. Copilot's own session logs stamp when each question starts and when it is answered, so the real numbers can be
@@ -86,7 +86,7 @@ Copilot already writes, shows the exact question or failure, and answers where t
 A question and a permission request, as they appear on a card (the first takes a number, the second is answered with one click). The
 permission card is a sample of a session that Huddle started itself, the only kind it offers **Allow once** and **Deny** for:
 
-![Two cards from the pane. One asks "What number would you like me to square?" and has a box for the number and a Send button. The other asks for approval to run "npm test -- checkout" and offers Allow once and Deny.](docs/img/cards.png)
+![Two cards from the pane. One asks "What number would you like me to square?" and has a box for the number and a Send button. The other asks for approval to run "npm test -- checkout" and offers Allow once and Deny.](/cards.png)
 
 Sessions that Huddle starts itself (**New session**, source builds only: the installed Huddle does not carry the Copilot SDK) can be
 approved, answered and sent messages from the pane. For sessions that run elsewhere, which is every session an installed Huddle
@@ -100,7 +100,7 @@ done, blue in progress, red blocked, grey still to do), the percentage and the t
 got without opening anything. A session with no task list shows no bar rather than a made-up one, and only the latest prompt's tasks
 count, so old work never reads "12 of 12".
 
-![Two session cards with a progress bar across the top of each. Upgrade the logging library is 40% done: two of five tasks are complete and Update the logger calls is in progress. Draft release notes is 50% done.](docs/img/card-progress.png)
+![Two session cards with a progress bar across the top of each. Upgrade the logging library is 40% done: two of five tasks are complete and Update the logger calls is in progress. Draft release notes is 50% done.](/card-progress.png)
 
 **Click a card for the whole story.** Below the progress bar and the status chips, the page's **Latest activity** answers "what did I
 ask, and where is it?":
@@ -117,7 +117,7 @@ deep dive: that subagent's own page, with the prompt it was given, the steps it 
 Subagents are read from the session's own log, so they appear as they start and change as they finish or fail. They are listed on
 their parent's page and not in the pane, **Back** returns to the list, and they go away with their parent.
 
-![The page of a subagent, the Task agent, which is in progress. It shows the prompt the agent was given, to move the logger calls to version 4 and run their tests, and its recent steps: two edits that are done and a test run in progress. A green Agent trail button below the button to the app opens the subagent's own trail.](docs/img/subagent-page.png)
+![The page of a subagent, the Task agent, which is in progress. It shows the prompt the agent was given, to move the logger calls to version 4 and run their tests, and its recent steps: two edits that are done and a test run in progress. A green Agent trail button below the button to the app opens the subagent's own trail.](/subagent-page.png)
 
 **The agent trail shows the whole run.** The green **Agent trail** button on a session's page (a subagent's too) opens a window of its own
 for that one session. It fills the work area of your display like any other maximized window, so the Windows taskbar stays in view, and
@@ -140,7 +140,7 @@ the trail on the taskbar and the pane comes back, so you keep seeing your agents
 The trail of the sample session Upgrade the logging library, which is in progress. Its plan is a graph from where it started: two
 tasks are done, one is running and two wait for it. Below the graph are the calls it made, in order, with its subagents' calls named:
 
-![The agent trail window of Upgrade the logging library, a session in progress. Tasks, 2 of 5 completed, is a graph joined by lines: a Start node with the prompt, two completed tasks, the task in progress highlighted, and two tasks that have not started. Below it, Calls and activity lists the prompt, the plan, a band where the first task started and the calls of the Explore agent subagent, with a Latest button at the bottom right.](docs/img/trail-overview.png)
+![The agent trail window of Upgrade the logging library, a session in progress. Tasks, 2 of 5 completed, is a graph joined by lines: a Start node with the prompt, two completed tasks, the task in progress highlighted, and two tasks that have not started. Below it, Calls and activity lists the prompt, the plan, a band where the first task started and the calls of the Explore agent subagent, with a Latest button at the bottom right.](/trail-overview.png)
 
 Every call says what it did, not only that it did something. Under its headline, in small monospace type, is the command that was
 run and where, the whole path of the file or notebook that was read, created or edited, what was searched for and where, the address
@@ -151,7 +151,7 @@ its tooltip. Where the agent describes a command in its own words, that is the h
 A click on a task opens its list. Here the completed task Find every call to the old logger lists the prompt that a subagent was
 given and two searches, each with its pattern and its folder:
 
-![The agent trail of Upgrade the logging library with one task opened. A click on the completed task Find every call to the old logger lists what happened while it ran: the prompt that the Explore agent was given, a search of src with its pattern and folder in monospace type, and the same search made by the Explore agent. The other tasks are closed.](docs/img/trail-activity.png)
+![The agent trail of Upgrade the logging library with one task opened. A click on the completed task Find every call to the old logger lists what happened while it ran: the prompt that the Explore agent was given, a search of src with its pattern and folder in monospace type, and the same search made by the Explore agent. The other tasks are closed.](/trail-activity.png)
 
 A session that is at work with no task list shows its calls and says so; a finished one keeps its last tasks, or its last actions when it
 never had a list. Huddle keeps the latest 500 steps of a session, and the page says when older
@@ -161,7 +161,7 @@ reads no other file.
 A finished session that kept no task list shows its last actions as a chain from the start. This one made four calls and one of them
 failed; a click on it shows what it said:
 
-![The agent trail of Review API changes, a finished session with no task list. Last actions shows its four last calls as a chain from Start. Reading docs\migration.md failed and is opened: it lists the call, the tool and the time, and in red File not found: C:\work\sdk\docs\migration.md. The other three actions completed.](docs/img/trail-last-actions.png)
+![The agent trail of Review API changes, a finished session with no task list. Last actions shows its four last calls as a chain from Start. Reading docs\migration.md failed and is opened: it lists the call, the tool and the time, and in red File not found: C:\work\sdk\docs\migration.md. The other three actions completed.](/trail-last-actions.png)
 
 Every part of a session's page is numbered in the [glossary](#screens-what-you-are-looking-at).
 
@@ -178,7 +178,7 @@ how an answer reaches the session, and where the arrow takes you.
 | **GitHub Copilot CLI** in a terminal: Windows Terminal, a console window or PowerShell | The same: a Copilot process that runs under a shell | The same: typed into its terminal after the check | **Go to Terminal session** raises the terminal and selects the tab |
 | **GitHub Copilot app** | The app's own session files and the app's process | UI Automation presses the app's own answer buttons or fills its box, without bringing the app forward | **Open in GitHub Copilot app** raises its window; pick the session in its list |
 
-![The pane's tabs, All 7, VS Code 3, Agency 2, Terminal 1 and Copilot app 1, above one card from each place: Draft release notes in VS Code, Migrate pipeline YAML in Agency, Review API changes in a terminal and Upgrade the logging library in the GitHub Copilot app.](docs/img/surfaces.png)
+![The pane's tabs, All 7, VS Code 3, Agency 2, Terminal 1 and Copilot app 1, above one card from each place: Draft release notes in VS Code, Migrate pipeline YAML in Agency, Review API changes in a terminal and Upgrade the logging library in the GitHub Copilot app.](/surfaces.png)
 
 The picture is drawn wider than the pane so that all five tabs show at once; in the pane the strip scrolls sideways. [Answer route](#terms-how-it-works)
 in the glossary and chapter 3 of the [engineering reference](https://github.com/agency-microsoft/playground/blob/main/plugins/huddle/docs/engineering.md) say how each route works and what it checks first.
@@ -201,7 +201,7 @@ flowchart LR
 Folded into the bar, Huddle shows a buddy for every session, the question that needs you, three counters (ready, needs input,
 failed) and an arrow that takes you to the session:
 
-![Huddle's compact bar in light mode with a session that needs input. Three small characters stand for the sessions, the question "What number would you like me to square?" is shown, and the counters read one ready, three need input and one failed.](docs/img/bar-attention-light.png)
+![Huddle's compact bar in light mode with a session that needs input. Three small characters stand for the sessions, the question "What number would you like me to square?" is shown, and the counters read one ready, three need input and one failed.](/bar-attention-light.png)
 
 ## 3. The value
 
@@ -267,7 +267,7 @@ plugin carries, downloads the Electron runtime that Huddle runs on (144 MB, once
 against a SHA-256 the plugin pins, puts Huddle on it for you alone and starts it, in about 30 seconds. A small bar appears at the top
 right of your screen. Press **Ctrl+Shift+H** to open the pane.
 
-![A terminal that shows what the install script prints: it downloads the Electron 43.8.8 runtime, unpacks Huddle 0.15.0 into the Programs folder of your profile and reports what is new.](docs/img/terminal-install.png)
+![A terminal that shows what the install script prints: it downloads the Electron 43.8.8 runtime, unpacks Huddle 0.15.0 into the Programs folder of your profile and reports what is new.](/terminal-install.png)
 
 **What to expect.** When an agent needs you, the bar turns orange and buzzes every two seconds. Press **Ctrl+Shift+H**, type or
 pick the answer on its card and press **Send**; the card clears when the session carries on. Nothing is sent until you do.
@@ -335,7 +335,7 @@ Huddle never updates itself, and nothing is installed without your say. The plug
 3. **You say it.** *Update huddle* refreshes the plugin if it can, says what is installed and what is new, and updates. The runtime is
    not downloaded again unless Electron's version changed, so an update downloads nothing and takes about fifteen seconds, most of it unpacking. *Is there a new huddle?* only tells you.
 
-![A terminal that shows the check and the update: the check reports that Huddle 0.14.0 is installed and 0.15.0 comes with the plugin, and the update replaces it, using the runtime that was downloaded before.](docs/img/terminal-update.png)
+![A terminal that shows the check and the update: the check reports that Huddle 0.14.0 is installed and 0.15.0 comes with the plugin, and the update replaces it, using the runtime that was downloaded before.](/terminal-update.png)
 
 To go back after a version was withdrawn, the owner publishes the older code as a new, higher version; the install script keeps an
 install that is newer than the plugin unless it is run with `-AllowOlder`.
@@ -447,7 +447,7 @@ running app with Huddle's built-in sample data. This showcase uses PNG copies re
 
 **The pane**
 
-![The pane with seven numbered callouts: 1 the title and counters, 2 the refresh, fold, expand and put-away buttons, 3 the tabs, 4 a session card, 5 a question, 6 a permission request and 7 the menu.](docs/img/pane-anatomy.png)
+![The pane with seven numbered callouts: 1 the title and counters, 2 the refresh, fold, expand and put-away buttons, 3 the tabs, 4 a session card, 5 a question, 6 a permission request and 7 the menu.](/pane-anatomy.png)
 
 1. **Title and counters.** Green: results ready. Orange: sessions that need input. Red: sessions that failed. The frame glows orange while something needs you.
 2. **Refresh, fold, expand, put away.** Refresh is also **F5**. **–** folds the pane into the bar. **⤢** expands the pane to 640 pixels and then restores it; the pane's edges and lower corners can be dragged for any size, and a double click on one puts it back. **✕** puts the pane away while Huddle keeps running.
@@ -459,7 +459,7 @@ running app with Huddle's built-in sample data. This showcase uses PNG copies re
 
 **A session's page**
 
-![A session's page with ten numbered callouts: 1 back to the list, 2 hide the session, 3 the progress bar, 4 the current task, 5 the chips, 6 the jump button, 7 the subagents, 8 the latest prompt, 9 the tasks and 10 recent activity. The green Agent trail button sits below the jump button.](docs/img/session-anatomy.png)
+![A session's page with ten numbered callouts: 1 back to the list, 2 hide the session, 3 the progress bar, 4 the current task, 5 the chips, 6 the jump button, 7 the subagents, 8 the latest prompt, 9 the tasks and 10 recent activity. The green Agent trail button sits below the jump button.](/session-anatomy.png)
 
 1. **Back** to the list.
 2. **Hide** the session from Huddle. It comes back with **⋯, Refresh and show hidden**.
